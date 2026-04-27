@@ -73,3 +73,22 @@ html, body{
     text-align: center;
     width: 100%;
 }
+
+/* Desktop Mode*/
+
+@media screen and (min-width: 992px) {
+    .extra-wrap{
+        flex-flow: row-reverse wrap;
+    }
+
+    .main-content {
+        flex: 3;
+        width: auto;
+    }
+
+    .aside {
+        flex: 1;
+        width: auto;
+        align-content: center;
+    }
+}
